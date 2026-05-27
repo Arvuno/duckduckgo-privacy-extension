@@ -26,7 +26,7 @@ export class TabState {
         this.cleanAmpUrl = null;
         this.requestId = tabData.requestId;
         this.status = tabData.status;
-        this.statusCode = null; // statusCode is set when headers are recieved in tabManager.js
+        this.statusCode = null; // statusCode is set when headers are received in tabManager.js
         /** @type {null | import('./ad-click-attribution-policy').AdClick} */
         this.adClick = null;
         /** @type {boolean} */
